@@ -12,7 +12,10 @@ export function AnimatedCursor() {
   useEffect(() => {
     if (typeof window !== 'undefined') {
         const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
-        setIsTouchDevice(isTouch);
+        if(isTouch) {
+            setIsTouchDevice(true);
+            return;
+        };
     }
 
     const handleMouseMove = (e: MouseEvent) => {
