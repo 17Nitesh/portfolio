@@ -11,24 +11,19 @@ const skillsData = [
     skills: ["C/C++", "Python", "Java", "SQL", "Bash/Shell Scripting"],
   },
   {
-    category: "Tools & OS",
-    icon: Wrench,
-    skills: ["Git", "Jupyter Notebook", "Google Colab", "Linux", "Windows", "Docker", "Excel", "PowerBI", "MySQL", "Postman"],
-  },
-  {
-    category: "Libraries/Frameworks",
-    icon: Cpu,
-    skills: ["Pandas", "NumPy", "scikit-learn", "TensorFlow", "PyTorch", "OpenCV", "PySpark", "PyTest"],
-  },
-  {
-    category: "Deep Learning",
-    icon: BrainCircuit,
-    skills: ["CNN", "YOLO", "Object Detection", "Feature Engineering", "Image Segmentation"],
-  },
-  {
     category: "Web Development",
     icon: Globe,
     skills: ["React.js", "Next.js", "Node.js", "Express.js", "Bcrypt.js", "HTML", "CSS", "JavaScript", "MongoDB"],
+  },
+  {
+    category: "Machine Learning & AI",
+    icon: BrainCircuit,
+    skills: ["Pandas", "NumPy", "scikit-learn", "TensorFlow", "PyTorch", "OpenCV", "PySpark", "PyTest", "CNN", "YOLO", "Object Detection", "Feature Engineering", "Image Segmentation"],
+  },
+  {
+    category: "Tools & OS",
+    icon: Wrench,
+    skills: ["Git", "Jupyter Notebook", "Google Colab", "Linux", "Windows", "Docker", "Excel", "PowerBI", "MySQL", "Postman"],
   },
   {
     category: "Networking and Systems",
