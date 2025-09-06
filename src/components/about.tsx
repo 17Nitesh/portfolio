@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "@/lib/utils";
 import { AnimatedCounter } from "@/components/animated-counter";
+import { User } from "lucide-react";
 
 const timelineData = [
   {
@@ -75,14 +75,9 @@ export function About() {
             <div className="container mx-auto px-4 grid md:grid-cols-3 gap-12 items-start">
                 <div className="md:col-span-1 md:sticky top-24">
                     <div className="relative">
-                        <Image
-                            src="https://picsum.photos/id/237/400/400"
-                            data-ai-hint="portrait man"
-                            alt="Nitesh"
-                            width={400}
-                            height={400}
-                            className="rounded-xl shadow-2xl shadow-primary/20 transition-all duration-500 hover:scale-105 hover:shadow-primary/40"
-                        />
+                      <div className="aspect-square max-w-[400px] w-full mx-auto md:mx-0 bg-primary/10 rounded-xl shadow-2xl shadow-primary/20 flex items-center justify-center">
+                        <User className="w-1/2 h-1/2 text-primary/80" />
+                      </div>
                     </div>
                     <div className="mt-8 space-y-6 text-center md:text-left">
                         <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-white">About Me</h2>
