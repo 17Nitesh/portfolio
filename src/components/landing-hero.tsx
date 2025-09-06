@@ -39,7 +39,7 @@ export function LandingHero() {
             </Link>
           </Button>
           <Button asChild variant="outline" className="group w-full sm:w-auto border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-110 shadow-lg hover:shadow-primary/50">
-            <Link href="/IIT_Jammu__Copy_.pdf" target="_blank">
+            <Link href="/IIT_Jammu__Copy_.pdf" target="_blank" rel="noopener noreferrer">
               <FileText className="mr-2 h-4 w-4 transition-transform duration-300 group-hover:rotate-12"/> Resume
             </Link>
           </Button>
