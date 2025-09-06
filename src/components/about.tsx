@@ -76,7 +76,7 @@ export function About() {
                 <div className="md:col-span-1 md:sticky top-24">
                     <div className="relative">
                         <Image
-                            src="https://picsum.photos/400/400"
+                            src="https://picsum.photos/id/237/400/400"
                             data-ai-hint="portrait man"
                             alt="Nitesh"
                             width={400}
@@ -87,7 +87,7 @@ export function About() {
                     <div className="mt-8 space-y-6 text-center md:text-left">
                         <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-white">About Me</h2>
                         <p className="text-muted-foreground leading-relaxed">
-                            I&apos;m Nitesh, a passionate developer who loves building interactive and meaningful projects. With experience in Chemical Engineering, Web Development, and AI/ML, I combine creativity with technical depth.
+                            I'm Nitesh, a passionate developer who loves building interactive and meaningful projects. With experience in Chemical Engineering, Web Development, and AI/ML, I combine creativity with technical depth.
                         </p>
                         <div className="flex justify-center md:justify-start gap-8 pt-4">
                             <div className="text-center">
