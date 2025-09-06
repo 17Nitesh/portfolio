@@ -29,17 +29,19 @@ export function LandingHero() {
 
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button asChild variant="outline" className="group w-full sm:w-auto border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-110 shadow-lg hover:shadow-primary/50">
-            <Link href="https://github.com/" target="_blank">
+            <Link href="https://github.com/17Nitesh" target="_blank">
               <Github className="mr-2 h-4 w-4 transition-transform duration-300 group-hover:rotate-12" /> GitHub
             </Link>
           </Button>
           <Button asChild variant="outline" className="group w-full sm:w-auto border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-110 shadow-lg hover:shadow-primary/50">
-            <Link href="https://linkedin.com/" target="_blank">
+            <Link href="https://www.linkedin.com/in/nitesh-bhardwaj-87294a252/" target="_blank">
               <Linkedin className="mr-2 h-4 w-4 transition-transform duration-300 group-hover:rotate-12" /> LinkedIn
             </Link>
           </Button>
-          <Button variant="outline" className="group w-full sm:w-auto border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-110 shadow-lg hover:shadow-primary/50">
-            <FileText className="mr-2 h-4 w-4 transition-transform duration-300 group-hover:rotate-12"/> Resume
+          <Button asChild variant="outline" className="group w-full sm:w-auto border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-110 shadow-lg hover:shadow-primary/50">
+            <Link href="/Nitesh_Bhardwaj_Resume.pdf" target="_blank">
+              <FileText className="mr-2 h-4 w-4 transition-transform duration-300 group-hover:rotate-12"/> Resume
+            </Link>
           </Button>
         </div>
       </div>
